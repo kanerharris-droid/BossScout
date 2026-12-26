@@ -27,5 +27,10 @@ Search, filter, and sort players by:
 ## Disclaimer
 BossScout is an unofficial fan-made utility and is not affiliated with Sports Interactive, Eidos, or the original Championship Manager 01/02 publishers.
 
+New in 1.2 
+added some player attributes 
+
 New in 1.1
 Added search by Nation.
+
+
