@@ -16,8 +16,7 @@ Search, filter, and sort players by:
 - **Wages**
 
 ## Installation
-1. Go to the **Releases** section of this repository.
-2. Download the latest release file (`.apk`).
+1. Download the latest release file (`.apk`).
 3. Install on your Android device and grant storage permissions if prompted to load your save/database.
 
 ## Usage
@@ -27,3 +26,6 @@ Search, filter, and sort players by:
 
 ## Disclaimer
 BossScout is an unofficial fan-made utility and is not affiliated with Sports Interactive, Eidos, or the original Championship Manager 01/02 publishers.
+
+New in 1.1
+Added search by Nation.
